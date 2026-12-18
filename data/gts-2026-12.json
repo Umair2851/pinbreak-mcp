@@ -1,0 +1,77 @@
+{
+  "verified": "2026-12-17",
+  "keys": [
+    {
+      "name": "WE6",
+      "root": "GTS Root R4",
+      "type": "EC P-384",
+      "spkiSha256": "LALux7WpkARY21N7EPPZqijs9P2Bo+RQ97hpPADIcnI=",
+      "certificateSha256": "kkmJRAppMA5mJS6q4azMcvssuv/zFgd/Kvt4TFpBxSQ=",
+      "source": "https://i.pki.goog/we6.crt"
+    },
+    {
+      "name": "WE7",
+      "root": "GTS Root R4",
+      "type": "EC P-384",
+      "spkiSha256": "AsDsH6DMBnTEj6K4uosmcVrMvtb3p1Xvip16zWMoIW8=",
+      "certificateSha256": "cHLP2MzNypOxHfhJIpiHOHskBEBnXQ9gDFiP7KHixEA=",
+      "source": "https://i.pki.goog/we7.crt"
+    },
+    {
+      "name": "WE8",
+      "root": "GTS Root R4",
+      "type": "EC P-384",
+      "spkiSha256": "ITu2ws3+ZxP3W2trtsL3OhHU53VPgaApFjUOBs4xyts=",
+      "certificateSha256": "bwaPdVcw4xoD4pXw6iFuTB+ueQESm/gP1z/3YYlJGbY=",
+      "source": "https://i.pki.goog/we8.crt"
+    },
+    {
+      "name": "WE9",
+      "root": "GTS Root R4",
+      "type": "EC P-384",
+      "spkiSha256": "aHSw+UdmRNsisYdoAYzTZhHo/zPc42oxReJTkLUrBcY=",
+      "certificateSha256": "mubhBiTMy0Y4XL5mupKhtA9193FBuMrHN0r3w/G7N+E=",
+      "source": "https://i.pki.goog/we9.crt"
+    },
+    {
+      "name": "WE10",
+      "root": "GTS Root R3",
+      "type": "EC P-384",
+      "spkiSha256": "g8GWduRoFMyeDMZsJUUwOwTHA7n9rDNZSOhpqrKv2l8=",
+      "certificateSha256": "TKFvi4+FYrq2kST+mx084F3JO2XcOE0UYlHqJE4IydE=",
+      "source": "https://i.pki.goog/we10.crt"
+    },
+    {
+      "name": "WR6",
+      "root": "GTS Root R1",
+      "type": "RSA 4096",
+      "spkiSha256": "NU/h/j+OfpQny+itYO5jUyPhK2PzF1y7CMoWJLPyaDo=",
+      "certificateSha256": "K1MtNT2JwHEZor8ihLYfgeDpIAt7wdYxBRmzqfj1UWo=",
+      "source": "https://i.pki.goog/wr6.crt"
+    },
+    {
+      "name": "WR7",
+      "root": "GTS Root R1",
+      "type": "RSA 4096",
+      "spkiSha256": "MWP7uDtKg8bWbT8pPunLQP2bekR1uOyBdCmnm5RUfAc=",
+      "certificateSha256": "U+lRNTUSDRbEXnAuQ76ouLg9OEJ0hBDtehNuP5v5Qlk=",
+      "source": "https://i.pki.goog/wr7.crt"
+    },
+    {
+      "name": "WR8",
+      "root": "GTS Root R1",
+      "type": "RSA 4096",
+      "spkiSha256": "vyBGpOLqTT/EIcTjPcD44G7oLrTG5574mkAvacUYPIk=",
+      "certificateSha256": "svDbsJgyZhxMG9+wn2nGdJcLt5t9S6nZiDNYAK1MSfE=",
+      "source": "https://i.pki.goog/wr8.crt"
+    },
+    {
+      "name": "WR9",
+      "root": "GTS Root R1",
+      "type": "RSA 4096",
+      "spkiSha256": "qSQC4FHNp1yBVppFP02dCw6QvZXvVyfNibonorHlypQ=",
+      "certificateSha256": "dX/2f4UnMBfGYfc+0ydNGJH1MYEtHRSU7BYCxlNZHzI=",
+      "source": "https://i.pki.goog/wr9.crt"
+    }
+  ]
+}

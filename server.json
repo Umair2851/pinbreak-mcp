@@ -1,0 +1,10 @@
+{
+  "$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name":"io.github.Umair2851/pinbreak-mcp",
+  "title":"PinBreak",
+  "description":"Offline Android and iOS certificate pin lookup, chain overlap and release test plans.",
+  "version":"1.0.0",
+  "repository":{"url":"https://github.com/Umair2851/pinbreak-mcp","source":"github"},
+  "websiteUrl":"https://pinbreak.dev/agents",
+  "packages":[{"registryType":"mcpb","identifier":"https://github.com/Umair2851/pinbreak-mcp/releases/download/v1.0.0/pinbreak-mcp.mcpb","fileSha256":"2e7d54f7af70957e971371bd45b4a101ae8282fad0d1d753442af9ce4f215c8d","transport":{"type":"stdio"}}]
+}

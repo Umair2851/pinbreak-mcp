@@ -1,0 +1,14 @@
+{
+  "name":"pinbreak-mcp",
+  "version":"1.0.0",
+  "description":"Offline Android and iOS certificate pin checks for MCP clients",
+  "mcpName":"io.github.Umair2851/pinbreak-mcp",
+  "homepage":"https://pinbreak.dev/agents",
+  "repository":"github:Umair2851/pinbreak-mcp",
+  "license":"MIT",
+  "engines":{"node":">=18"},
+  "bin":{"pinbreak-mcp":"server.cjs"},
+  "files":["server.cjs","engine.cjs","data/*.json","release-check.txt","skills","test.cjs"],
+  "scripts":{"test":"node test.cjs"},
+  "keywords":["mcp","mcp-server","android","ios","certificate-pinning","spki"]
+}

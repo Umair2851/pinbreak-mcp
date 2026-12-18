@@ -1,0 +1,19 @@
+name: Publish PinBreak to MCP Registry
+on: workflow_dispatch
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.actor == 'Umair2851'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify publisher and publish release metadata
+        run: |
+          set -eu
+          curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.37/mcp-publisher_linux_amd64.tar.gz -o cli.tar.gz
+          echo 'b02fb3df0a3ae35a1ebcf66cf64f367890360ac7a143c8a2a597f541586be4e4  cli.tar.gz' | sha256sum -c -
+          tar -xzf cli.tar.gz mcp-publisher
+          curl -fsSL "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/server.json" -o server.json
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

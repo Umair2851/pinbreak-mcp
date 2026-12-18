@@ -1,0 +1,26 @@
+Certificate rotation · mobile release check
+Copy one block per build, hostname and proposed chain. Keep it in your team's release ticket.
+
+Service owner and planned switch date
+Rollback contact and decision deadline
+
+Build number, platform and OS version
+Oldest supported release or current release
+Journey (for example, sign-in)
+Exact host used by this journey
+Current issuer and root
+Proposed issuer and root
+Chain source, date and client profile
+Keys required for this host (leaf, CA or both)
+Matching key in each required group
+Coverage gaps or unknowns
+
+Device and staging environment
+Result with current chain
+Result with proposed chain
+Decision, evidence and reviewer
+Next step and owner
+
+Repeat on both releases for every chain the provider may serve.
+A static match alone does not establish that the app connects.
+Keep private keys, credentials and customer data out of this ticket.
